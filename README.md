@@ -4,7 +4,7 @@
 
 **Synchronized lyrics API. Word-level, line-level, or plain.**
 
-A single serverless endpoint that resolves lyrics from seven providers, normalises every payload into one shape, and serves it as JSON, enhanced LRC, TTML, or plain text.
+A single serverless endpoint that resolves lyrics from various providers, normalises every payload into one shape, and serves it as JSON, enhanced LRC, TTML, or plain text.
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vercel](https://img.shields.io/badge/Vercel-Functions-000?logo=vercel&logoColor=white)](https://vercel.com/docs/functions)
